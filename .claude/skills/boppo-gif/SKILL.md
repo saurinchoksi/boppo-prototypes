@@ -2,8 +2,7 @@
 name: boppo-gif
 description: GIFs of the Boppo tablet, drawn without it: an illustrated Boppo whose buttons light
   as a game would light them. Use to draw a new one, change one or look at one, and before a GIF
-  generator is written, changed or run, and to open the GIF studio, a page for painting one by
-  hand.
+  generator is written, changed or run.
 ---
 
 # Drawing the tablet
@@ -20,11 +19,6 @@ Which generator:
 - **A new GIF**: `G new <path>.py [<out dir>]`, a starter that lights button 0 green for 2 s, or a
   copy of the generator whose GIFs come closest.
 - **A one-off**: `G new /tmp/<name>.py`. It skips step 3: its GIFs stay where step 1 wrote them.
-
-**The studio** (`studio.py`), for someone who'd rather paint an animation on a timeline than ask
-for a generator: `uv run <folder>/studio.py` from the project's root, so its animations go in
-`studio/` there. Leave it running in the background and give them the address it prints
-(`http://127.0.0.1:8765/`); its `--help` says the rest.
 
 The drawing (`tablet-drawing.py`, which every generator loads as the module `drawing`, so a change
 to it changes every GIF: re-check them all). Buttons 0-4 are the top row, 5-9 the bottom row, the
